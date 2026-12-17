@@ -15,7 +15,7 @@
   </a>
 </p>
 
-Welcome to my GitHub page! I'm **Lahiru Chathuranga**, an Executive - Business Analyst at Hatton Plantations PLC and an MSc graduate in Geo-Informatics from the Postgraduate Institute of Agriculture (PGIA), University of Peradeniya. My work sits at the intersection of **multi-sensor remote sensing, spatial deep learning, precision agriculture, and business intelligence**.
+Welcome to my GitHub page! I'm **Lahiru Chathuranga**, an Executive - Business Analyst at Hatton Plantations PLC and an MSc in Geo-Informatics from the Postgraduate Institute of Agriculture (PGIA), University of Peradeniya & BSc(Hons) in Agricultural Technology & Management from University of Peradeniya. My work sits at the intersection of **multi-sensor remote sensing, spatial deep learning, precision agriculture, and business intelligence**.
 
 ### Featured Research & Projects
 - **Early Blister Blight Risk Forecasting (MSc Research):** Streamlit & Folium Web GIS platform powered by an LSTM neural network and Google Earth Engine (Sentinel-2, Landsat-8, ERA5-Land, SRTM DEM) for pre-visual disease risk mapping in commercial tea estates.
